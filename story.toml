@@ -1,0 +1,32 @@
+# Her name opens the story. Her nickname appears in the New Year greeting.
+name = "Lara"
+nickname = "Lawi"
+signature = "Kerbie"
+
+# Each page shows one photo or a pair with an excerpt from letter.txt.
+# Put asterisks around the words to set in italics.
+# File numbers refer to photos/. Alt text describes each image for screen readers.
+[[memories]]
+photos = [1]
+excerpt = "Of all the things I got to experience this year, *getting to love you and be loved by you* will always be my favorite."
+alt = ["Kerbie and Lara leaning together for a selfie."]
+
+[[memories]]
+photos = [2, 3]
+excerpt = "I probably would’ve rated this year a solid 5/10 if it weren’t for you *(you’re responsible for the remaining five points, btw).*"
+alt = ["A close-up of Lara looking at the camera.", "A matching close-up of Kerbie."]
+
+[[memories]]
+photos = [4]
+excerpt = "Even the most mundane days are a little more enjoyable when I get to spend them *with you.*"
+alt = ["Kerbie and Lara with cups of ice cream."]
+
+[[memories]]
+photos = [6]
+excerpt = "I cherish all the memories we’ve made together, from our *road trips and random galas* to our never-ending banter."
+alt = ["The two of us in our helmets."]
+
+[[memories]]
+photos = [5]
+excerpt = "I love you, Lawi. Very, very deeply. *Deeper than the oceans of Io.*"
+alt = ["The two of us cheek to cheek under the lights."]

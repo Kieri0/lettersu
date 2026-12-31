@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#560e21">
+  <title>A Year of Us</title>
+  <style>/*STYLE*/</style>
+</head>
+<body data-view="cover">
+  <div id="night" aria-hidden="true"><canvas id="sky"></canvas></div>
+  <main>
+    <section id="cover">
+      <h1 tabindex="-1"><em>For</em> <span id="recipient"></span></h1>
+      <button id="open" aria-label="Open the letter">
+        <img id="envelope" src="assets/envelope.webp" width="1536" height="1024" alt="Blush envelope with a heart-shaped wax seal" draggable="false">
+      </button>
+    </section>
+    <section id="memories" hidden>
+      <figure id="spread" tabindex="-1">
+        <div id="photos"></div>
+        <figcaption><blockquote id="excerpt"></blockquote></figcaption>
+      </figure>
+    </section>
+    <section id="letter-page" hidden>
+      <article>
+        <div id="letter"><h2 id="greeting" tabindex="-1"></h2></div>
+        <p id="signature"></p>
+      </article>
+    </section>
+    <section id="question" hidden>
+      <div id="keepsakes" aria-hidden="true"></div>
+      <h2 tabindex="-1">Will you spend your <br><em>2027</em> with me?</h2>
+      <div id="answers">
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+      </div>
+    </section>
+    <section id="finale" hidden>
+      <h2 tabindex="-1"><em id="cheer">Yey!</em> Happy New Year,<br><span id="nickname"></span></h2>
+    </section>
+  </main>
+  <nav aria-label="Story" hidden>
+    <button id="back">Back</button>
+    <button id="music" aria-label="Play Alexandra by Reality Club" aria-pressed="false">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <path class="play" d="M4 2.5v11L13 8Z"/>
+        <path class="pause" d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/>
+      </svg>
+      <span>Alexandra</span>
+    </button>
+    <button id="next">Next</button>
+  </nav>
+  <dialog id="viewer" aria-label="Enlarged photo">
+    <button id="close" autofocus>Close</button>
+  </dialog>
+  <audio id="soundtrack" preload="metadata" src="assets/alexandra.mp3"></audio>
+  <script type="application/json" id="content">/*STORY*/</script>
+  <script>/*MUSIC*/</script>
+  <script>/*SKY*/</script>
+  <script>/*SCRIPT*/</script>
+</body>
+</html>
